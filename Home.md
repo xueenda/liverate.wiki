@@ -16,8 +16,6 @@ Request URL: https://api.rate.com/v/1/rate/get?object_id=98AksD4
 
 
 ```
-#!text
-
 API: e2589f9bacdf1cab556843c00bf0a6222ab24c64
 Timestamp: 1370892622
 Signature: fUWDCJump/cOsWjE+kI0AueIhZA=
@@ -34,8 +32,6 @@ To obtain an API key please register here.
 
 Example:
 ```
-#!text
-
 API: e2589f9bacdf1cab556843c00bf0a6222ab24c64
 ```
 
@@ -45,8 +41,6 @@ An API Secret will be sent to you via Email or Developer API website once the ap
 
 Example:
 ```
-#!text
-
 0ca06fef862c36bb4d93f5122ac49f0509e67778
 ```
 
@@ -56,8 +50,6 @@ The time of the API request, in UNIX timestamp format.
 
 Example:
 ```
-#!text
-
 Timestamp: 1370892622
 ```
 
@@ -81,8 +73,6 @@ Gather all GET and POST parameters of the request, as well as the API Key and Ti
 
 Example parameter string:
 ```
-#!text
-
 auth_api=e2589f9bacdf1cab556843c00bf0a6222ab24c64&auth_timestamp=1370892622&object_id=98AksD4
 ```
 ###Step 2 — Build signature base string
@@ -97,8 +87,6 @@ Generate the signature base string by following these steps:
 
 Example signature base:
 ```
-#!text
-
 GET&https%3A%2F%2Fapi.rate.com%2Fv%2F1%2Frate%2Fget&auth_api%3Dd83a2db49dc70ebd2499c103f867a95254772aa0%26auth_timestamp%3D1370892622%26object_id%3D98AksD4
 ```
 
@@ -114,8 +102,6 @@ Generate a signing token by following these steps:
 
 Example signing token:
 ```
-#!text
-
 e2589f9bacdf1cab556843c00bf0a6222ab24c64&1370892622&0ca06fef862c36bb4d93f5122ac49f0509e67778
 ```
 
@@ -125,8 +111,6 @@ The signature calculating uses the **HMAC-SHA1** algorithm. Calculate the signat
 
 Example signature:
 ```
-#!text
-
 Signature: fUWDCJump/cOsWjE+kI0AueIhZA=
 ```
 
