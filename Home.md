@@ -12,7 +12,7 @@ VersionID is v1. Results of all commands are returned in JSON format.
 
 Authentication tokens are sent as part of the HTTP request header. Below is a sample API request URL and an example of the authentication headers:
 
-Request URL: https://rate.kagogo.co/v/1/rate/get?object_id=98AksD4
+Request URL: http://rate.kagogo.co/v1/rate/get?object_id=98AksD4
 
 
 ```
