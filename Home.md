@@ -4,7 +4,7 @@ This document is an overview of the first iteration of the rate API and associat
 #URL Convention
 The external API is accessed with the following URL layout:
 
-http://api.rate.com/versionid/entity/action
+http://rate.kagogo.co/versionid/entity/action
 
 VersionID is v1. Results of all commands are returned in JSON format.
 
@@ -12,7 +12,7 @@ VersionID is v1. Results of all commands are returned in JSON format.
 
 Authentication tokens are sent as part of the HTTP request header. Below is a sample API request URL and an example of the authentication headers:
 
-Request URL: https://api.rate.com/v/1/rate/get?object_id=98AksD4
+Request URL: https://rate.kagogo.co/v/1/rate/get?object_id=98AksD4
 
 
 ```
@@ -87,7 +87,7 @@ Generate the signature base string by following these steps:
 
 Example signature base:
 ```
-GET&https%3A%2F%2Fapi.rate.com%2Fv%2F1%2Frate%2Fget&auth_api%3Dd83a2db49dc70ebd2499c103f867a95254772aa0%26auth_timestamp%3D1370892622%26object_id%3D98AksD4
+GET&https%3A%2F%2Frate.kagogo.co%2Fv%2F1%2Frate%2Fget&auth_api%3Dd83a2db49dc70ebd2499c103f867a95254772aa0%26auth_timestamp%3D1370892622%26object_id%3D98AksD4
 ```
 
 ###Step 3 — Generate a signing token
@@ -281,7 +281,7 @@ object
 
 ### Example ###
 
-http://api.rate.com/v1/rate/save
+http://rate.kagogo.co/v1/rate/save
 ####  App with categories ####
 
 ```
@@ -348,7 +348,7 @@ object
 
 ### Example ###
 
-http://api.rate.com/v1/rate/get?object_id=1234567890
+http://rate.kagogo.co/v1/rate/get?object_id=1234567890
 ####  App with categories ####
 
 ```
@@ -395,7 +395,7 @@ object
 
 ### Example ###
 
-http://api.rate.com/v1/feedback/save
+http://rate.kagogo.co/v1/feedback/save
 ####  App with categories ####
 
 ```
@@ -437,7 +437,7 @@ feedbacks
 
 ### Example ###
 
-http://api.rate.com/v1/feedback/get?object_id=1234567890
+http://rate.kagogo.co/v1/feedback/get?object_id=1234567890
 ####  App with categories ####
 
 ```
@@ -480,7 +480,7 @@ feedbacks
 
 ### Example ###
 
-http://api.rate.com/v1/feedback/get?object_id=1234567890
+http://rate.kagogo.co/v1/feedback/get?object_id=1234567890
 ####  App with categories ####
 
 ```
