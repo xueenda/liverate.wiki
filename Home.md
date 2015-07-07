@@ -490,6 +490,6 @@ http://rate.kagogo.co/v1/feedback/get?object_id=1234567890
         "code": 2000,
         "message": "OK"
     },
-    "feedbacks": [<feedback>,<feedback>,<feedback>]
+    "objects": [<object>,<object>,<object>]
 }
 ```
